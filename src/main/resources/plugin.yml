@@ -1,0 +1,25 @@
+name: MountPlugin
+version: '1.0'
+main: me.yourname.mountplugin.MountPlugin
+api-version: '1.21'
+author: YourName
+description: Mount and tame any living creature with full WASD control and special abilities
+softdepend: [ProtocolLib]
+
+commands:
+  mount:
+    description: Mount the creature you're looking at
+    usage: /<command>
+    permission: mountplugin.mount
+  unmount:
+    description: Unmount your current mount
+    usage: /<command>
+    permission: mountplugin.unmount
+
+permissions:
+  mountplugin.mount:
+    description: Allows mounting creatures
+    default: true
+  mountplugin.unmount:
+    description: Allows unmounting
+    default: true
